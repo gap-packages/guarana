@@ -20,7 +20,7 @@ this package is available at
 
      https://gap-packages.github.io/guarana/
 
-in form of a gzipped tar archive. The standard method is to unpack the
+in the form of a gzipped tar archive. The standard method is to unpack the
 package into the `pkg` directory of your GAP distribution. This will
 create a `guarana` subdirectory.
 For other non-standard options please see the chapter "Installing a GAP
